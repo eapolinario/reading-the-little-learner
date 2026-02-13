@@ -1,0 +1,7 @@
+#+title: Reading The Little Learner
+
+This repository contains notes and experiments while reading [[https://www.thelittlelearner.com/][The Little Learner]].
+
+* Contents
+- Racket snippets and scratch files for chapter exercises.
+- Small experiments to verify concepts as I read.
